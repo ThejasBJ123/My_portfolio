@@ -1,0 +1,11 @@
+.agent/
+.gemini/
+/tmp/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+config/db.php.bak
+fix_services_table.php
+check_tables.php
+*.log
